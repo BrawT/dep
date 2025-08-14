@@ -16,6 +16,7 @@ function App() {
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
       </div>
+      <h1>this is DEV haha</h1>
       <h1>HAIFA SHLITAAA</h1>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
